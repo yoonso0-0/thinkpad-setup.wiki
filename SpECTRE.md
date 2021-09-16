@@ -29,6 +29,13 @@ Error fix : add something like `-D BOOST_ROOT=~/libs/boost_1_66_0` to the spectr
 ./build charm++ multicore-linux-x86_64 clang --with-production -j8 
 ```
 
+`Could not find charm module EveryLB.  Make sure you have built the LIBS
+  target when building charm++`
+:
+```
+./build LIBS multicore-linux-x86_64-clang -j8
+```
+
 #### hdf5
 * https://portal.hdfgroup.org/display/support/Building+HDF5+with+CMake
 
