@@ -7,6 +7,11 @@ Last update : Sep 16 2021
 
 ## Native build
 
+#### Blas
+```
+make HOSTCC=clang (or gcc)
+```
+
 #### Blaze
 * https://bitbucket.org/blaze-lib/blaze/src/master/
 
