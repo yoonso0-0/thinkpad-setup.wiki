@@ -5,7 +5,7 @@ Last update : Sep 16 2021
 * Using VSCode with Docker https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
 * https://spectre-code.org/installation.html
 
-## Local build
+## Native build
 
 #### Blaze
 * https://bitbucket.org/blaze-lib/blaze/src/master/
