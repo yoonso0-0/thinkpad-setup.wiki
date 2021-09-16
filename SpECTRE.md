@@ -2,7 +2,7 @@ Last update : Sep 16 2021
 
 
 ## Using docker or singularity
-* Using VSCode with Docker https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
+* VSCode with Docker container https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
 * https://spectre-code.org/installation.html
 
 ## Native build
