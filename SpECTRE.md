@@ -6,6 +6,15 @@ Last update : Sep 16 2021
 * https://spectre-code.org/installation.html
 
 ## Native build
+```
+cmake -D CMAKE_CXX_COMPILER=clang++ \
+-D CMAKE_C_COMPILER=clang \
+-D CMAKE_Fortran_COMPILER=gfortran \
+-D BOOST_ROOT=~/libs/boost_1_66_0 \
+-D CHARM_ROOT=/home/yoonsoo/libs/charm/multicore-linux-x86_64-clang \
+-D CATCH_INCLUDE_DIR=~/libs/Catch2/include \
+/home/yoonsoo/work/spectre
+```
 
 #### Blas
 ```
@@ -40,6 +49,9 @@ Error fix : add something like `-D BOOST_ROOT=~/libs/boost_1_66_0` to the spectr
 ```
 ./build LIBS multicore-linux-x86_64-clang -j8
 ```
+
+#### GSL library
+
 
 #### hdf5
 * https://portal.hdfgroup.org/display/support/Building+HDF5+with+CMake
