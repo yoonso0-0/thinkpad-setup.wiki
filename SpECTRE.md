@@ -5,7 +5,7 @@ Last update : Sep 16 2021
 * VSCode with Docker container https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
 * https://spectre-code.org/installation.html
 
-## Native build
+## Native build (with clang)
 ```
 cmake -D CMAKE_CXX_COMPILER=clang++ \
 -D CMAKE_C_COMPILER=clang \
