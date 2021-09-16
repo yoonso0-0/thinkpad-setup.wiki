@@ -1,6 +1,11 @@
 Last update : Sep 16 2021
 
-### Local build
+
+## Using docker or singularity
+* Using VSCode with Docker https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
+* https://spectre-code.org/installation.html
+
+## Local build
 
 #### Blaze
 * https://bitbucket.org/blaze-lib/blaze/src/master/
@@ -23,7 +28,3 @@ Last update : Sep 16 2021
 #### libxsmm
 
 #### yaml-cpp
-
-### Using docker or singularity
-* Using VSCode with Docker https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
-* https://spectre-code.org/installation.html
