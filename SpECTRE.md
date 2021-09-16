@@ -13,7 +13,9 @@ Last update : Sep 16 2021
 #### Boost
 * https://www.boost.org/users/download/
 
-> Note : the latest version might not work
+> Note : Required version is >= 1.60.0, but the latest version might not work
+
+Error fix : add something like `-D BOOST_ROOT=~/libs/boost_1_66_0` to the spectre cmake command.
 
 #### Brigand
 * https://github.com/edouarda/brigand
