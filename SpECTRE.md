@@ -50,6 +50,13 @@ Error fix : add something like `-D BOOST_ROOT=~/libs/boost_1_66_0` to the spectr
 ./build LIBS multicore-linux-x86_64-clang -j8
 ```
 
+#### doxygen (optional)
+dependency : flex, bison
+```
+sudo apt-get install flex-old
+```
+
+
 #### GSL library
 * https://www.gnu.org/software/gsl/
 ```
