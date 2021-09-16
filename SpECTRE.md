@@ -8,12 +8,12 @@ Last update : Sep 16 2021
 ## Native build (with clang)
 ```
 cmake -D CMAKE_CXX_COMPILER=clang++ \
--D CMAKE_C_COMPILER=clang \
--D CMAKE_Fortran_COMPILER=gfortran \
--D BOOST_ROOT=~/libs/boost_1_66_0 \
--D CHARM_ROOT=/home/yoonsoo/libs/charm/multicore-linux-x86_64-clang \
--D CATCH_INCLUDE_DIR=~/libs/Catch2/include \
-/home/yoonsoo/work/spectre
+      -D CMAKE_C_COMPILER=clang \
+      -D CMAKE_Fortran_COMPILER=gfortran \
+      -D BOOST_ROOT=~/libs/boost_1_66_0 \
+      -D CHARM_ROOT=/home/yoonsoo/libs/charm/multicore-linux-x86_64-clang \
+      -D CATCH_INCLUDE_DIR=~/libs/Catch2/include \
+      /home/yoonsoo/work/spectre
 ```
 
 #### Blas
