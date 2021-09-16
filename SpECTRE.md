@@ -51,10 +51,19 @@ Error fix : add something like `-D BOOST_ROOT=~/libs/boost_1_66_0` to the spectr
 ```
 
 #### GSL library
-
+* https://www.gnu.org/software/gsl/
+```
+sudo ./configure && sudo make && sudo make install
+```
 
 #### hdf5
 * https://portal.hdfgroup.org/display/support/Building+HDF5+with+CMake
+
+#### jemalloc
+* https://github.com/jemalloc/jemalloc
+```
+sudo ./autogen.sh && sudo make && sudo make install
+```
 
 #### libsharp
 
