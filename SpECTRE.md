@@ -25,6 +25,10 @@ Error fix : add something like `-D BOOST_ROOT=~/libs/boost_1_66_0` to the spectr
 
 #### Charm++
 
+```
+./build charm++ multicore-linux-x86_64 clang --with-production -j8 
+```
+
 #### hdf5
 * https://portal.hdfgroup.org/display/support/Building+HDF5+with+CMake
 
