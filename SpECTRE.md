@@ -24,7 +24,6 @@ Last update : Sep 16 2021
 #### Charm++
 
 #### hdf5
-* https://portal.hdfgroup.org/display/support/Downloads
 * https://portal.hdfgroup.org/display/support/Building+HDF5+with+CMake
 
 #### libsharp
