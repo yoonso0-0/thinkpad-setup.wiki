@@ -1,3 +1,5 @@
 Welcome to the thinkpad-setup wiki!
-[Link Text](WikiPage)
+
+### Work
+* [Setting up env for SpECTRE](https://github.com/yoonso0-0/thinkpad-setup/wiki/SpECTRE)
 
