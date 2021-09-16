@@ -9,10 +9,10 @@ Last update : Sep 16 2021
 
 #### Blas
 ```
-make HOSTCC=clang (or gcc)
+sudo apt-get install -y libopenblas-dev
 ```
 
-#### Blaze
+#### Blaze 3.8
 * https://bitbucket.org/blaze-lib/blaze/src/master/
 
 #### Boost
