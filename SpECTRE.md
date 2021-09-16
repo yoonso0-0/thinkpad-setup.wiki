@@ -1,9 +1,5 @@
 Last update : Sep 16 2021
 
-
-
-## SpECTRE
-
 ### Local build
 
 #### Blaze
