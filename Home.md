@@ -1,13 +1,18 @@
 Last update : Sep 17 2021
 
-# SpECTRE
 
 
-## Using docker or singularity
+# Work
+
+
+## SpECTRE
+
+
+### Using docker or singularity
 * VSCode with Docker container https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
 * https://spectre-code.org/installation.html
 
-## Native build (with clang)
+### Native build (with clang)
 ```
 cmake -D CMAKE_CXX_COMPILER=clang++ \
       -D CMAKE_C_COMPILER=clang \
