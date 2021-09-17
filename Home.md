@@ -5,12 +5,13 @@ Last update : Sep 17 2021
 Some essentials
 ```
 sudo apt update -y && \
-sudo apt install -y wget git autoconf \
+sudo apt install -y wget curl git autoconf \
                     gdb lcov ccache \
                     gcc g++ gfortran \
                     clang clang-format clang-tidy \
-                    gnome-tweaks gnome-tweak-tool chrony \
-                    libssl-dev
+                    gnome-tweaks gnome-tweak-tool gnome-shell-extensions \
+                    chrony libssl-dev && \
+sudo add-apt-repository universe && sudo apt update -y
 ```
 
 CMake
@@ -28,15 +29,14 @@ Python (using pip)
 ```
 sudo apt install -y python3-pip python3-numpy python3-matplotlib \
                  python3-ipython python3-scipy python3-h5py \
-                 # .. other packages
+                 jupyter
 ```
 
 Tex
 ```
+sudo apt install -y texlive texlive-base texlive-fonts-recommended \
+                    texlive-latex-base texlive-latex-extra texlive-latex-recommended
 ```
-
-
-
 
 
 #### Language & Keyboard input
@@ -66,6 +66,7 @@ sudo apt install -y fonts-powerline fonts-firacode fonts-inconsolata \
 #### Terminal
 Preferences - Shortcuts
 * New Tab : `Ctrl+T`
+* Close Tab : `Ctrl+W`
 * Tabs : Switch to Tab N : `Ctrl+N`
 
 #### Map `rm` to trash
@@ -113,7 +114,10 @@ sudo apt install htop
 ### Native build (with clang)
 Required:
 ```
-
+sudo apt install -y libgsl-dev libjemalloc-dev \
+                    libopenblas-dev liblapack-dev \
+                    libhdf5-dev hdf5-tools \
+                    libboost-dev
 ```
 
 Additionals:
