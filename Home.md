@@ -61,7 +61,8 @@ sudo apt install -y texlive texlive-base \
 ```
 sudo apt install -y fonts-powerline fonts-firacode fonts-inconsolata \
                     fonts-oxygen fonts-noto-mono fonts-nanum \
-                    fonts-roboto fonts-cascadia-code fonts-cmu 
+                    fonts-roboto fonts-cascadia-code fonts-cmu \
+                    ttf-dejavu ttf-ubuntu-font-family
 ```
 
 ## Configuring shell
@@ -76,6 +77,7 @@ sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/to
 
 [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 
+#### Zsh plugins
 * auto suggestions
 ```
 git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
@@ -87,6 +89,13 @@ and add the plugin `zsh-autosuggestions` inside `.zshrc`
 git clone https://github.com/zsh-users/zsh-completions ${ZSH_CUSTOM:=~/.oh-my-zsh/custom}/plugins/zsh-completions
 ```
 and also add the plugin `zsh-completions`.
+
+* fast syntax highlighting
+```
+git clone https://github.com/zdharma/fast-syntax-highlighting.git \
+  ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/fast-syntax-highlighting
+```
+with `fast-syntax-highlighting`
 
 #### Terminal
 Preferences - Shortcuts
@@ -106,6 +115,10 @@ add `alias rm="trash"` alias to `.zshrc`
 cd ~/.ssh
 ssh-keygen -t rsa -C "<email-address>"
 ```
+
+#### Colorschemes
+* https://github.com/Mayccoll/Gogh
+
 
 
 ## Softwares
@@ -144,10 +157,10 @@ to `.zshrc`.
 ### Native build (with clang)
 Required:
 ```
-sudo apt install -y libgsl-dev libjemalloc-dev \
+sudo apt install -y gfortran-8 libgsl-dev libjemalloc-dev \
                     libopenblas-dev liblapack-dev \
                     libhdf5-dev hdf5-tools \
-                    libboost-dev
+                    libboost-dev libboost-program-options-dev
 ```
 
 Additionals:
