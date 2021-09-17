@@ -3,7 +3,8 @@ Last update : Sep 17 2021
 ## Ubuntu
 
 ```
-sudo apt install gnome-tweak-tool
+sudo apt update -y && \
+sudo apt install -y gnome-tweak-tool chrony
 ```
 
 
@@ -17,10 +18,29 @@ sudo apt install gnome-tweak-tool
 
 * Keyboard & Mouse
   * Keyboard - Additional Layout Options - Caps Lock behavior - Caps Lock is also a Ctrl
+* Startup Applications
+  * Chrome
+  * Dropbox
+  * Slack
+* Top Bar
+  * Battery Percentage : `On`
+
+#### Fonts
+```
+sudo apt install -y fonts-firacode fonts-inconsolata \
+                    fonts-oxygen fonts-noto fonts-nanum \
+                    fonts-roboto
+```
+
+https://fonts.google.com/
+* Droid Sans Mono
+* Consolas
+* Montserrat
+
+#### Map `rm` to trash
 
 
-
-### Softwares
+## Softwares
 
 
 * Google chrome
@@ -34,6 +54,7 @@ sudo apt install htop
 ```
 
 * [Dropbox](https://www.dropbox.com/install-linux)
+* [Slack](https://slack.com/downloads/linux) : get `.deb`
 
 
 
