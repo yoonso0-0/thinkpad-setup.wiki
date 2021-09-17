@@ -64,16 +64,6 @@ sudo apt install -y fonts-powerline fonts-firacode fonts-inconsolata \
                     fonts-roboto fonts-cascadia-code fonts-cmu 
 ```
 
-#### Terminal
-Preferences - Shortcuts
-* New Tab : `Ctrl+T`
-* Close Tab : `Ctrl+W`
-* Tabs : Switch to Tab N : `Ctrl+N`
-
-#### Map `rm` to trash
-
-
-
 ## Configuring shell
 Install `zsh` : 
 ```
@@ -86,7 +76,16 @@ sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/to
 
 [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 
-## SSH keys
+
+#### Terminal
+Preferences - Shortcuts
+* New Tab : `Ctrl+T`
+* Close Tab : `Ctrl+W`
+* Tabs : Switch to Tab N : `Ctrl+N`
+
+#### Mapping `rm` to trash
+
+#### SSH keys
 
 
 
