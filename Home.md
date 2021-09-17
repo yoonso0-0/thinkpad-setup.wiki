@@ -84,6 +84,11 @@ Preferences - Shortcuts
 * Tabs : Switch to Tab N : `Ctrl+N`
 
 #### Mapping `rm` to trash
+```
+sudo apt install trash-cli
+```
+add `alias rm="trash"` alias to `.zshrc`
+
 
 #### SSH keys
 ```
@@ -132,3 +137,15 @@ sudo apt install -y doxygen
 
 pip3 install beautifulsoup4 pybtex
 ```
+
+#### Charm++
+* Clone https://github.com/UIUC-PPL/charm
+```
+git clone https://github.com/UIUC-PPL/charm && \
+cd charm && \
+git checkout v6.10.2 && \
+./build charm++ multicore-linux-x86_64 clang --with-production && \
+./build everylb multicore-linux-x86_64 clang --with-production 
+```
+
+
