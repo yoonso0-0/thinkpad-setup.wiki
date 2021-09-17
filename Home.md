@@ -5,7 +5,7 @@ Last update : Sep 17 2021
 Some essentials
 ```
 sudo apt update -y && \
-sudo apt install -y wget curl git autoconf \
+sudo apt install -y wget curl git autoconf ssh \
                     gdb lcov ccache \
                     gcc g++ gfortran \
                     clang clang-format clang-tidy \
@@ -86,7 +86,10 @@ Preferences - Shortcuts
 #### Mapping `rm` to trash
 
 #### SSH keys
-
+```
+cd ~/.ssh
+ssh-keygen -t rsa -C "<email-address>"
+```
 
 
 ## Softwares
