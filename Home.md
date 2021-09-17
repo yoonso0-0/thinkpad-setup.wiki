@@ -129,4 +129,6 @@ sudo apt install -y libgsl-dev libjemalloc-dev \
 Additionals:
 ```
 sudo apt install -y doxygen 
+
+pip3 install beautifulsoup4 pybtex
 ```
