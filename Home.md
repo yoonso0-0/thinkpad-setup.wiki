@@ -1,8 +1,10 @@
 Last update : Sep 17 2021
 
+* Google chrome
+```
+sudo dpkg -i google-chrome-stable_current_amd64.deb
+```
 
-
-# Work
 
 
 ## SpECTRE
