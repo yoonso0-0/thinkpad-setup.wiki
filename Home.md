@@ -1,6 +1,6 @@
 Last update : Sep 17 2021
 
-## Ubuntu 20.04
+# Ubuntu 20.04
 
 Some essentials
 ```
