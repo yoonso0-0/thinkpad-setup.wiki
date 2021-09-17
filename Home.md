@@ -1,6 +1,6 @@
 Last update : Sep 17 2021
 
-## Ubuntu
+## Ubuntu 20.04
 
 Some essentials
 ```
@@ -9,7 +9,8 @@ sudo apt install -y wget git autoconf \
                     gdb lcov ccache \
                     gcc g++ gfortran \
                     clang clang-format clang-tidy \
-                    gnome-tweaks gnome-tweak-tool chrony
+                    gnome-tweaks gnome-tweak-tool chrony \
+                    libssl-dev
 ```
 
 CMake
@@ -23,10 +24,13 @@ make -j8
 sudo make install
 ```
 
-Python
+Python (using pip)
+```
+sudo apt install -y python3-pip python3-numpy python3-matplotlib \
+                 python3-ipython python3-scipy python3-h5py \
+                 # .. other packages
 ```
 
-```
 Tex
 ```
 ```
@@ -59,13 +63,21 @@ sudo apt install -y fonts-powerline fonts-firacode fonts-inconsolata \
                     fonts-roboto fonts-cascadia-code fonts-cmu 
 ```
 
+#### Terminal
+Preferences - Shortcuts
+* New Tab : `Ctrl+T`
+* Tabs : Switch to Tab N : `Ctrl+N`
+
 #### Map `rm` to trash
 
-## Configuring shell
 
+
+## Configuring shell
+Install `zsh` : 
 ```
-sudo apt install -y zsh && chsh -s /usr/bin/zsh
+sudo apt install -y zsh
 ```
+and also `oh-my-zsh` :
 ```
 sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"
 ```
