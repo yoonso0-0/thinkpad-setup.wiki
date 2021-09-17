@@ -13,10 +13,10 @@ sudo apt install gnome-tweak-tool
 * Settings - Region & Language - add Korean(Hangul) input source.
 * Choose Korean as an input source on the top right panel.
 
-#### Use Caps Lock as Ctrl
-You first need gnome-tweak-tool
+#### Gnome tweaks
 
-Tweaks - Keyboard & Mouse - Keyboard - Additional Layout Options - Caps Lock behavior - choose 'Caps Lock is also a Ctrl'
+* Keyboard & Mouse
+  * Keyboard - Additional Layout Options - Caps Lock behavior - Caps Lock is also a Ctrl
 
 
 
@@ -32,6 +32,8 @@ sudo dpkg -i google-chrome-stable_current_amd64.deb
 ```
 sudo apt install htop
 ```
+
+* [Dropbox](https://www.dropbox.com/install-linux)
 
 
 
