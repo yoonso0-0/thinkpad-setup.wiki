@@ -1,8 +1,23 @@
 Last update : Sep 17 2021
 
+## Ubuntu
+
+Settings - Region & Language - add Korea input source
+
+
+
+
+### Softwares
+
+
 * Google chrome
 ```
 sudo dpkg -i google-chrome-stable_current_amd64.deb
+```
+
+* htop
+```
+sudo apt install htop
 ```
 
 
