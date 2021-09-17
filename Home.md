@@ -76,6 +76,17 @@ sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/to
 
 [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 
+* auto suggestions
+```
+git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
+```
+and add the plugin `zsh-autosuggestions` inside `.zshrc`
+
+* completions
+```
+git clone https://github.com/zsh-users/zsh-completions ${ZSH_CUSTOM:=~/.oh-my-zsh/custom}/plugins/zsh-completions
+```
+and also add the plugin `zsh-completions`.
 
 #### Terminal
 Preferences - Shortcuts
@@ -113,6 +124,14 @@ sudo apt install htop
 * [Dropbox](https://www.dropbox.com/install-linux)
 * [Slack](https://slack.com/downloads/linux) : get `.deb`
 
+
+### Vim
+Install NeoVim with `sudo apt install -y neovim`, then add
+```
+alias vi='nvim'
+alias vim='nvim'
+```
+to `.zshrc`.
 
 
 ## SpECTRE
