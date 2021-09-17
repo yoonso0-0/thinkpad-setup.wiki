@@ -154,6 +154,8 @@ to `.zshrc`.
 * VSCode with Docker container https://spectre-code.org/dev_guide_quick_start_docker_vscode.html
 * https://spectre-code.org/installation.html
 
+
+
 ### Native build (with clang)
 Required:
 ```
@@ -165,7 +167,7 @@ sudo apt install -y gfortran-8 libgsl-dev libjemalloc-dev \
 
 Additionals:
 ```
-sudo apt install -y doxygen 
+sudo apt install -y doxygen yapf3 pybind11-dev
 
 pip3 install beautifulsoup4 pybtex
 ```
