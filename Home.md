@@ -2,10 +2,37 @@ Last update : Sep 17 2021
 
 ## Ubuntu
 
+Some essentials
 ```
 sudo apt update -y && \
-sudo apt install -y gnome-tweak-tool chrony
+sudo apt install -y wget git autoconf \
+                    gdb lcov ccache \
+                    gcc g++ gfortran \
+                    clang clang-format clang-tidy \
+                    gnome-tweaks gnome-tweak-tool chrony
 ```
+
+CMake
+```
+wget https://cmake.org/files/v3.18/cmake-3.18.2.tar.gz && \
+tar -xf  cmake-3.18.2.tar.gz && \
+cd cmake-3.18.2 && \
+./bootstrap && \
+make -j8
+
+sudo make install
+```
+
+Python
+```
+
+```
+Tex
+```
+```
+
+
+
 
 
 #### Language & Keyboard input
@@ -27,17 +54,23 @@ sudo apt install -y gnome-tweak-tool chrony
 
 #### Fonts
 ```
-sudo apt install -y fonts-firacode fonts-inconsolata \
-                    fonts-oxygen fonts-noto fonts-nanum \
-                    fonts-roboto
+sudo apt install -y fonts-powerline fonts-firacode fonts-inconsolata \
+                    fonts-oxygen fonts-noto-mono fonts-nanum \
+                    fonts-roboto fonts-cascadia-code fonts-cmu 
 ```
 
-https://fonts.google.com/
-* Droid Sans Mono
-* Consolas
-* Montserrat
-
 #### Map `rm` to trash
+
+## Configuring shell
+
+```
+sudo apt install -y zsh && chsh -s /usr/bin/zsh
+```
+```
+sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"
+```
+
+[Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 
 
 ## Softwares
@@ -66,74 +99,12 @@ sudo apt install htop
 * https://spectre-code.org/installation.html
 
 ### Native build (with clang)
-```
-cmake -D CMAKE_CXX_COMPILER=clang++ \
-      -D CMAKE_C_COMPILER=clang \
-      -D CMAKE_Fortran_COMPILER=gfortran \
-      -D BOOST_ROOT=~/libs/boost_1_66_0 \
-      -D CHARM_ROOT=/home/yoonsoo/libs/charm/multicore-linux-x86_64-clang \
-      -D CATCH_INCLUDE_DIR=~/libs/Catch2/include \
-      /home/yoonsoo/work/spectre
+Required:
 ```
 
-#### Blas
-```
-sudo apt-get install -y libopenblas-dev
 ```
 
-#### Blaze 3.8
-* https://bitbucket.org/blaze-lib/blaze/src/master/
-
-#### Boost
-* https://www.boost.org/users/download/
-
-> Note : Required version is >= 1.60.0, but the latest version might not work
-
-Error fix : add something like `-D BOOST_ROOT=~/libs/boost_1_66_0` to the spectre cmake command.
-
-#### Brigand
-* https://github.com/edouarda/brigand
-
-#### Catch2
-* https://github.com/catchorg/Catch2
-
-#### Charm++
-
+Additionals:
 ```
-./build charm++ multicore-linux-x86_64 clang --with-production -j8 
+sudo apt install -y doxygen 
 ```
-
-`Could not find charm module EveryLB.  Make sure you have built the LIBS
-  target when building charm++`
-:
-```
-./build LIBS multicore-linux-x86_64-clang -j8
-```
-
-#### doxygen (optional)
-dependency : flex, bison
-```
-sudo apt-get install flex-old
-```
-
-
-#### GSL library
-* https://www.gnu.org/software/gsl/
-```
-sudo ./configure && sudo make && sudo make install
-```
-
-#### hdf5
-* https://portal.hdfgroup.org/display/support/Building+HDF5+with+CMake
-
-#### jemalloc
-* https://github.com/jemalloc/jemalloc
-```
-sudo ./autogen.sh && sudo make && sudo make install
-```
-
-#### libsharp
-
-#### libxsmm
-
-#### yaml-cpp
