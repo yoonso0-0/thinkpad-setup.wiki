@@ -2,11 +2,13 @@ Last update : Sep 17 2021
 
 ## Ubuntu
 
+
+
 #### Language & Keyboard input
-* Settings - Region & Language - add Korean input source.
+
 * Click 'Mange Installed Languages' - 'Install/Remove Languages' - find Korean and apply
-
-
+* Settings - Region & Language - add Korean(Hangul) input source.
+* Choose Korean as an input source on the top right panel
 
 
 ### Softwares
