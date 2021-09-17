@@ -6,9 +6,11 @@ Last update : Sep 17 2021
 
 #### Language & Keyboard input
 
-* Click 'Mange Installed Languages' - 'Install/Remove Languages' - find Korean and apply
+* Click 'Mange Installed Languages' - 'Install/Remove Languages' - find Korean and click apply.
 * Settings - Region & Language - add Korean(Hangul) input source.
-* Choose Korean as an input source on the top right panel
+* Choose Korean as an input source on the top right panel.
+
+
 
 
 ### Softwares
