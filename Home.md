@@ -2,6 +2,9 @@ Last update : Sep 17 2021
 
 ## Ubuntu
 
+```
+sudo apt install gnome-tweak-tool
+```
 
 
 #### Language & Keyboard input
@@ -10,6 +13,10 @@ Last update : Sep 17 2021
 * Settings - Region & Language - add Korean(Hangul) input source.
 * Choose Korean as an input source on the top right panel.
 
+#### Use Caps Lock as Ctrl
+You first need gnome-tweak-tool
+
+Tweaks - Keyboard & Mouse - Keyboard - Additional Layout Options - Caps Lock behavior - choose 'Caps Lock is also a Ctrl'
 
 
 
