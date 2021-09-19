@@ -65,6 +65,13 @@ sudo apt install -y fonts-powerline fonts-firacode fonts-inconsolata \
                     ttf-dejavu ttf-ubuntu-font-family
 ```
 
+#### Git
+```
+git config --global user.email "ykim7@caltech.edu" && \
+git config --global user.name "Yoonsoo Kim"
+```
+
+
 ## Configuring shell
 Install `zsh` : 
 ```
@@ -118,6 +125,7 @@ ssh-keygen -t rsa -C "<email-address>"
 
 #### Colorschemes
 * https://github.com/Mayccoll/Gogh
+
 
 
 
