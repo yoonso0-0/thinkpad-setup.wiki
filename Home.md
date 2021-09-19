@@ -41,7 +41,35 @@ sudo apt install -y texlive texlive-base \
 ```
 
 * See also https://tex.stackexchange.com/questions/540429/tlmgr-in-ubuntu-20-04-local-tex-live-2019-is-older-than-remote-repository-2
+First remove all existing texlive
+```
+sudo apt-get remove texlive* && \
+rm -rf /usr/local/texlive/2020  && \
+rm -rf ~/.texlive2020           && \
+rm -rf /usr/local/texlive/2019  && \
+rm -rf ~/.texlive2019
+```
+(texlive directory maybe in `/usr/share` as well..)
+Then, create a place for a new TexLive distribution to live, and give your user ownership of this directory
+```
+sudo mkdir -p /usr/local/texlive/2020 && \
+sudo chown "$USER" /usr/local/texlive
+```
 
+Download and manually install TexLive
+```
+mkdir /tmp/texlive && cd /tmp/texlive && \
+wget http://mirror.ctan.org/systems/texlive/tlnet/install-tl.zip && \
+unzip ./install-tl.zip -d install-tl && \
+cd install-tl/install-tl-$(date +%Y%m%d) && \
+sudo perl ./install-tl
+```
+Post-Installation: you need to add to the path environment
+```
+export MANPATH="$MANPATH:/usr/local/texlive/202<N>/texmf-dist/doc/man" && \
+export INFOPATH="$INFOPATH:/usr/local/texlive/202<N>/texmf-dist/doc/info" && \
+export PATH=/usr/local/texlive/202<N>/bin/x86_64-linux:$PATH
+```
 
 #### Language & Keyboard input
 
