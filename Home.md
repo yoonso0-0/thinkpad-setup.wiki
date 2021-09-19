@@ -36,7 +36,8 @@ sudo apt install -y python3-pip python3-numpy python3-matplotlib \
 ```
 sudo apt install -y texlive texlive-base \
                     texlive-latex-base texlive-latex-extra texlive-latex-recommended \
-                    texlive-fonts-recommended texlive-font-utils texlive-science
+                    texlive-fonts-recommended texlive-font-utils texlive-fonts-extra \
+                    texlive-science latexmk
 ```
 
 
