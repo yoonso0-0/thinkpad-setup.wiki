@@ -40,6 +40,8 @@ sudo apt install -y texlive texlive-base \
                     texlive-science latexmk
 ```
 
+* See also https://tex.stackexchange.com/questions/540429/tlmgr-in-ubuntu-20-04-local-tex-live-2019-is-older-than-remote-repository-2
+
 
 #### Language & Keyboard input
 
