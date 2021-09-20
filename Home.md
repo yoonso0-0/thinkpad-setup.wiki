@@ -86,7 +86,7 @@ sudo $(which tlmgr) update --self
 #### Gnome tweaks
 
 * Keyboard & Mouse
-  * Keyboard - Additional Layout Options - Caps Lock behavior - Caps Lock is also a Ctrl
+  * Keyboard - Additional Layout Options - Ctrl position - Caps Lock as Ctrl
 * Startup Applications
   * Chrome
   * Dropbox
