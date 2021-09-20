@@ -71,6 +71,12 @@ export INFOPATH="$INFOPATH:/usr/local/texlive/202<N>/texmf-dist/doc/info" && \
 export PATH=/usr/local/texlive/202<N>/bin/x86_64-linux:$PATH
 ```
 
+```
+sudo $(which tlmgr) update --self
+```
+
+
+
 #### Language & Keyboard input
 
 * Click 'Mange Installed Languages' - 'Install/Remove Languages' - find Korean and click apply.
