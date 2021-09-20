@@ -214,7 +214,7 @@ Additionals:
 ```
 sudo apt install -y doxygen yapf3 pybind11-dev
 
-pip3 install beautifulsoup4 pybtex
+pip3 install beautifulsoup4 pybtex coverxygen yapf
 ```
 
 #### Charm++
