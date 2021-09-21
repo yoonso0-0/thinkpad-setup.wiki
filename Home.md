@@ -182,6 +182,8 @@ sudo apt install htop
 * [Dropbox](https://www.dropbox.com/install-linux)
 * [Slack](https://slack.com/downloads/linux) : get `.deb`
 
+* VScode : Settings : `"keyboard.dispatch": "keyCode"`
+
 
 ### Vim
 Install NeoVim with `sudo apt install -y neovim`, then add
