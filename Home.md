@@ -33,14 +33,17 @@ sudo apt install -y python3-pip python3-numpy python3-matplotlib \
 ```
 
 #### Tex
+Basic:
 ```
 sudo apt install -y texlive texlive-base \
                     texlive-latex-base texlive-latex-extra texlive-latex-recommended \
                     texlive-fonts-recommended texlive-font-utils texlive-fonts-extra \
                     texlive-science latexmk
 ```
+but this does not work well when updating packages..
 
-* See also https://tex.stackexchange.com/questions/540429/tlmgr-in-ubuntu-20-04-local-tex-live-2019-is-older-than-remote-repository-2
+See https://tex.stackexchange.com/questions/540429/tlmgr-in-ubuntu-20-04-local-tex-live-2019-is-older-than-remote-repository-2
+
 First remove all existing texlive
 ```
 sudo apt-get remove texlive* && \
