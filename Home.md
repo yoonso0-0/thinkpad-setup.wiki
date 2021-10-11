@@ -73,7 +73,7 @@ export MANPATH="$MANPATH:/usr/local/texlive/202<N>/texmf-dist/doc/man" && \
 export INFOPATH="$INFOPATH:/usr/local/texlive/202<N>/texmf-dist/doc/info" && \
 export PATH=/usr/local/texlive/202<N>/bin/x86_64-linux:$PATH
 ```
-
+and update with:
 ```
 sudo $(which tlmgr) update --self
 sudo $(which tlmgr) update --all
