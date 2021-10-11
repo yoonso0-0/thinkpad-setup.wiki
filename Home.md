@@ -73,8 +73,8 @@ export PATH=/usr/local/texlive/202<N>/bin/x86_64-linux:$PATH
 
 ```
 sudo $(which tlmgr) update --self
+sudo $(which tlmgr) update --all
 ```
-
 
 
 #### Language & Keyboard input
