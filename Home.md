@@ -232,4 +232,6 @@ git checkout v6.10.2 && \
 ./build everylb multicore-linux-x86_64 clang --with-production 
 ```
 
+#### Google benchmark
+https://github.com/google/benchmark#installation
 
