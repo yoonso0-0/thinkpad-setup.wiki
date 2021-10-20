@@ -163,6 +163,12 @@ cd ~/.ssh
 ssh-keygen -t rsa -C "<email-address>"
 ```
 
+#### sshfs
+```
+sshfs ykim@wheeler.caltech.edu:/home/ykim -o transform_symlinks -o follow_symlinks ~/sshfs/wheeler
+```
+
+
 #### Colorschemes
 * https://github.com/Mayccoll/Gogh
 
