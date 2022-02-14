@@ -191,6 +191,11 @@ sudo apt install htop
 ```
 
 * [Dropbox](https://www.dropbox.com/install-linux)
+Requires following dependencies:
+```
+sudo apt install python3-gpg glibc-source libgtk-3-dev libglib2.0-dev libappindicator-dev
+```
+
 * [Slack](https://slack.com/downloads/linux) : get `.deb`
 
 * VScode : Settings : `"keyboard.dispatch": "keyCode"`
