@@ -1,4 +1,4 @@
-Last update : Sep 17 2021
+Last update : Feb 2022
 
 ## Ubuntu 20.04
 
@@ -82,7 +82,7 @@ sudo $(which tlmgr) update --all
 
 #### Language & Keyboard input
 
-* Click 'Mange Installed Languages' - 'Install/Remove Languages' - find Korean and click apply.
+* Click 'Mange Installed Languages' - 'Install/Remove Languages' - find Korean and click apply (need to restart)
 * Settings - Region & Language - add Korean(Hangul) input source.
 * Choose Korean as an input source on the top right panel.
 
@@ -90,6 +90,8 @@ sudo $(which tlmgr) update --all
 
 * Keyboard & Mouse
   * Keyboard - Additional Layout Options - Ctrl position - Caps Lock as Ctrl
+  * Keyboard - Additional Layout Options - Korean Hangul/Hanja keys - Make right Alt a Hangul Key
+  
 * Startup Applications
   * Chrome
   * Dropbox
