@@ -10,7 +10,7 @@ sudo apt install -y wget curl git autoconf ssh \
                     gcc g++ gfortran \
                     clang clang-format clang-tidy \
                     gnome-tweaks gnome-tweak-tool gnome-shell-extensions \
-                    chrony libssl-dev && \
+                    chrony libssl-dev build-essential && \
 sudo add-apt-repository universe && sudo apt update -y
 ```
 
