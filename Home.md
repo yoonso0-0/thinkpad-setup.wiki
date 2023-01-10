@@ -241,7 +241,7 @@ pip3 install beautifulsoup4 pybtex coverxygen yapf
 git clone https://github.com/UIUC-PPL/charm && \
 cd charm && \
 git checkout v7.0.0 && \
-./build charm++ multicore-linux-x86_64 clang --with-production
+./build charm++ multicore-linux-x86_64 clang -fPIC --with-production
 ```
 
 #### Google benchmark
