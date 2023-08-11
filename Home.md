@@ -231,9 +231,11 @@ sudo apt install -y gfortran-8 libgsl-dev libjemalloc-dev \
 Additionals:
 ```
 sudo apt install -y doxygen yapf3 pybind11-dev
-
 pip3 install beautifulsoup4 pybtex coverxygen yapf
 ```
+
+#### Catch 2
+https://github.com/catchorg/Catch2/blob/devel/docs/cmake-integration.md#installing-catch2-from-git-repository
 
 #### Charm++
 * Clone https://github.com/UIUC-PPL/charm
