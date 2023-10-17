@@ -237,6 +237,10 @@ pip3 install beautifulsoup4 pybtex coverxygen yapf
 #### Catch 2
 https://github.com/catchorg/Catch2/blob/devel/docs/cmake-integration.md#installing-catch2-from-git-repository
 
+```
+cmake -Bbuild -H. -DBUILD_TESTING=OFF -DBUILD_SHARED_LIBS=ON
+```
+
 #### Charm++
 * Clone https://github.com/UIUC-PPL/charm
 * Kyle : build with shared libraries, and apply patches
