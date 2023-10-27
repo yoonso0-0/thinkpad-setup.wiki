@@ -222,7 +222,7 @@ to `.zshrc`.
 ### Native build (with clang)
 Required:
 ```
-sudo apt install -y gfortran-8 libgsl-dev libjemalloc-dev \
+sudo apt install -y gfortran libgsl-dev libjemalloc-dev \
                     libopenblas-dev liblapack-dev \
                     libhdf5-dev hdf5-tools \
                     libboost-dev libboost-program-options-dev
@@ -230,7 +230,7 @@ sudo apt install -y gfortran-8 libgsl-dev libjemalloc-dev \
 
 Additionals:
 ```
-sudo apt install -y doxygen yapf3 pybind11-dev
+sudo apt install -y doxygen black pybind11-dev
 pip3 install beautifulsoup4 pybtex coverxygen yapf
 ```
 
